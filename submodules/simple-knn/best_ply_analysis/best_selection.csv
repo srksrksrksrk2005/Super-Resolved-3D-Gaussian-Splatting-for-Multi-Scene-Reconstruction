@@ -1,9 +1,0 @@
-scene,best_root,iteration,psnr,ssim,score,n_test,ply_path,copied_to
-aeroplane,NONE,,,,,0,,
-bike,NONE,,,,,0,,
-buddha,NONE,,,,,0,,
-cycle,NONE,,,,,0,,
-face,NONE,,,,,0,,
-firehydrant,NONE,,,,,0,,
-still3,NONE,,,,,0,,
-toy,NONE,,,,,0,,
